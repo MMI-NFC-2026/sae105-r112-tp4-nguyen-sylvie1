@@ -1,3 +1,22 @@
 /**
 * Accordeon
 */
+
+
+
+@supports (interpolate-size: allow-keywords) {
+  :root {
+    interpolate-size: allow-keywords;
+    display : inline-block;
+  }
+}
+
+details {
+    transition: height 0.5s ease;
+    height: 2.5rem;
+}
+
+details[open] {
+    height: auto;
+    overflow: hidden;
+}
